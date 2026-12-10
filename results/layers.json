@@ -1,0 +1,45 @@
+{
+  "spark": "4.0.2",
+  "pyiceberg": "0.10.0",
+  "master": "local[4]",
+  "as_of": "2026-12-08",
+  "bronze": {
+    "rows": 229388,
+    "columns": 23,
+    "files": 20,
+    "bytes": 847619384,
+    "sha256": "303db922b541e4440906f5a7e8be32fb55e8808f950ffddb8c272f1548212a65"
+  },
+  "silver": {
+    "rows": 5379,
+    "with_net_salary": 3199,
+    "with_legacy_salary": 2527,
+    "with_skills": 4377,
+    "valid_converted_gross": 575,
+    "valid_non_ruble": 141,
+    "rows_by_month": {
+      "2023-12": 371,
+      "2024-01": 332,
+      "2024-02": 689,
+      "2024-03": 830,
+      "2024-04": 263,
+      "2024-05": 407,
+      "2024-06": 345,
+      "2024-07": 526,
+      "2024-08": 897,
+      "2024-09": 719
+    },
+    "quality": {
+      "segment_rows": 5379,
+      "missing_required": 0,
+      "invalid_publication": 0,
+      "duplicate_identity": 0,
+      "invalid_skills": 0,
+      "salary_status": {
+        "missing": 2177,
+        "valid": 3199,
+        "outside_range": 3
+      }
+    }
+  }
+}

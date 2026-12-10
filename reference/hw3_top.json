@@ -1,0 +1,313 @@
+{
+  "source": "DataEng3, results/analysis.json and results/storage.json",
+  "raw_sha256": "303db922b541e4440906f5a7e8be32fb55e8808f950ffddb8c272f1548212a65",
+  "raw_rows": 229388,
+  "top_frequency": {
+    "1": [
+      {
+        "k": 1,
+        "skills": [
+          "php"
+        ],
+        "n": 4031,
+        "salary_n": 1997,
+        "median": 145000.0
+      },
+      {
+        "k": 1,
+        "skills": [
+          "mysql"
+        ],
+        "n": 2261,
+        "salary_n": 1241,
+        "median": 150000.0
+      },
+      {
+        "k": 1,
+        "skills": [
+          "git"
+        ],
+        "n": 1809,
+        "salary_n": 942,
+        "median": 140000.0
+      },
+      {
+        "k": 1,
+        "skills": [
+          "laravel"
+        ],
+        "n": 1441,
+        "salary_n": 713,
+        "median": 140000.0
+      },
+      {
+        "k": 1,
+        "skills": [
+          "javascript"
+        ],
+        "n": 1200,
+        "salary_n": 655,
+        "median": 120000.0
+      },
+      {
+        "k": 1,
+        "skills": [
+          "postgresql"
+        ],
+        "n": 1030,
+        "salary_n": 497,
+        "median": 175000.0
+      },
+      {
+        "k": 1,
+        "skills": [
+          "docker"
+        ],
+        "n": 964,
+        "salary_n": 497,
+        "median": 180000.0
+      },
+      {
+        "k": 1,
+        "skills": [
+          "symfony"
+        ],
+        "n": 919,
+        "salary_n": 359,
+        "median": 180000.0
+      },
+      {
+        "k": 1,
+        "skills": [
+          "html"
+        ],
+        "n": 906,
+        "salary_n": 537,
+        "median": 105000.0
+      },
+      {
+        "k": 1,
+        "skills": [
+          "sql"
+        ],
+        "n": 861,
+        "salary_n": 427,
+        "median": 135000.0
+      }
+    ],
+    "2": [
+      {
+        "k": 2,
+        "skills": [
+          "mysql",
+          "php"
+        ],
+        "n": 2094,
+        "salary_n": 1151,
+        "median": 145000.0
+      },
+      {
+        "k": 2,
+        "skills": [
+          "git",
+          "php"
+        ],
+        "n": 1686,
+        "salary_n": 882,
+        "median": 140000.0
+      },
+      {
+        "k": 2,
+        "skills": [
+          "laravel",
+          "php"
+        ],
+        "n": 1342,
+        "salary_n": 657,
+        "median": 140000.0
+      },
+      {
+        "k": 2,
+        "skills": [
+          "git",
+          "mysql"
+        ],
+        "n": 1116,
+        "salary_n": 586,
+        "median": 135000.0
+      },
+      {
+        "k": 2,
+        "skills": [
+          "javascript",
+          "php"
+        ],
+        "n": 1101,
+        "salary_n": 599,
+        "median": 120000.0
+      },
+      {
+        "k": 2,
+        "skills": [
+          "php",
+          "postgresql"
+        ],
+        "n": 975,
+        "salary_n": 471,
+        "median": 180000.0
+      },
+      {
+        "k": 2,
+        "skills": [
+          "docker",
+          "php"
+        ],
+        "n": 907,
+        "salary_n": 467,
+        "median": 180000.0
+      },
+      {
+        "k": 2,
+        "skills": [
+          "php",
+          "symfony"
+        ],
+        "n": 872,
+        "salary_n": 337,
+        "median": 180000.0
+      },
+      {
+        "k": 2,
+        "skills": [
+          "html",
+          "php"
+        ],
+        "n": 837,
+        "salary_n": 487,
+        "median": 102500.0
+      },
+      {
+        "k": 2,
+        "skills": [
+          "php",
+          "sql"
+        ],
+        "n": 800,
+        "salary_n": 392,
+        "median": 137500.0
+      }
+    ],
+    "3": [
+      {
+        "k": 3,
+        "skills": [
+          "git",
+          "mysql",
+          "php"
+        ],
+        "n": 1030,
+        "salary_n": 540,
+        "median": 135000.0
+      },
+      {
+        "k": 3,
+        "skills": [
+          "javascript",
+          "mysql",
+          "php"
+        ],
+        "n": 717,
+        "salary_n": 415,
+        "median": 120000.0
+      },
+      {
+        "k": 3,
+        "skills": [
+          "laravel",
+          "mysql",
+          "php"
+        ],
+        "n": 696,
+        "salary_n": 368,
+        "median": 135000.0
+      },
+      {
+        "k": 3,
+        "skills": [
+          "git",
+          "laravel",
+          "php"
+        ],
+        "n": 641,
+        "salary_n": 336,
+        "median": 135000.0
+      },
+      {
+        "k": 3,
+        "skills": [
+          "html",
+          "mysql",
+          "php"
+        ],
+        "n": 544,
+        "salary_n": 337,
+        "median": 105000.0
+      },
+      {
+        "k": 3,
+        "skills": [
+          "git",
+          "javascript",
+          "php"
+        ],
+        "n": 535,
+        "salary_n": 284,
+        "median": 125000.0
+      },
+      {
+        "k": 3,
+        "skills": [
+          "html",
+          "javascript",
+          "php"
+        ],
+        "n": 526,
+        "salary_n": 308,
+        "median": 100000.0
+      },
+      {
+        "k": 3,
+        "skills": [
+          "css",
+          "html",
+          "php"
+        ],
+        "n": 493,
+        "salary_n": 280,
+        "median": 100000.0
+      },
+      {
+        "k": 3,
+        "skills": [
+          "git",
+          "php",
+          "ооп"
+        ],
+        "n": 481,
+        "salary_n": 252,
+        "median": 127000.0
+      },
+      {
+        "k": 3,
+        "skills": [
+          "docker",
+          "mysql",
+          "php"
+        ],
+        "n": 463,
+        "salary_n": 257,
+        "median": 180000.0
+      }
+    ]
+  }
+}

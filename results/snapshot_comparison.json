@@ -1,0 +1,99 @@
+{
+  "summary": [
+    {
+      "stack_size": 1,
+      "stacks": 953,
+      "medians_30": 80,
+      "medians_10": 158,
+      "new_medians": 78
+    },
+    {
+      "stack_size": 2,
+      "stacks": 15914,
+      "medians_30": 489,
+      "medians_10": 1507,
+      "new_medians": 1018
+    },
+    {
+      "stack_size": 3,
+      "stacks": 127455,
+      "medians_30": 1081,
+      "medians_10": 5300,
+      "new_medians": 4219
+    }
+  ],
+  "examples": [
+    {
+      "stack_size": 1,
+      "stack": [
+        "orm"
+      ],
+      "vacancy_count": 40,
+      "salary_count": 29,
+      "previous": null,
+      "current": "135000.000",
+      "rank": 1
+    },
+    {
+      "stack_size": 1,
+      "stack": [
+        "atlassian jira"
+      ],
+      "vacancy_count": 54,
+      "salary_count": 28,
+      "previous": null,
+      "current": "180000.000",
+      "rank": 2
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "laravel",
+        "mongodb"
+      ],
+      "vacancy_count": 62,
+      "salary_count": 29,
+      "previous": null,
+      "current": "250000.000",
+      "rank": 1
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "laravel",
+        "английский язык"
+      ],
+      "vacancy_count": 60,
+      "salary_count": 29,
+      "previous": null,
+      "current": "174000.000",
+      "rank": 2
+    },
+    {
+      "stack_size": 3,
+      "stack": [
+        "laravel",
+        "mongodb",
+        "php"
+      ],
+      "vacancy_count": 62,
+      "salary_count": 29,
+      "previous": null,
+      "current": "250000.000",
+      "rank": 1
+    },
+    {
+      "stack_size": 3,
+      "stack": [
+        "git",
+        "ms sql",
+        "php"
+      ],
+      "vacancy_count": 55,
+      "salary_count": 29,
+      "previous": null,
+      "current": "130000.000",
+      "rank": 2
+    }
+  ]
+}

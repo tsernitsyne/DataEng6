@@ -1,0 +1,7 @@
+.venv/
+.runs/
+__pycache__/
+lake/
+spark-warehouse/
+derby.log
+hs_err_pid*.log

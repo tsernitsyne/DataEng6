@@ -1,0 +1,392 @@
+[
+  {
+    "rank": 1,
+    "stack_size": 1,
+    "stack": [
+      "php"
+    ],
+    "vacancy_count": 4031,
+    "salary_count": 2489,
+    "median_salary_rub": "140000.000",
+    "hw3_median_rub": 145000.0,
+    "hw3_salary_count": 1997
+  },
+  {
+    "rank": 2,
+    "stack_size": 1,
+    "stack": [
+      "mysql"
+    ],
+    "vacancy_count": 2261,
+    "salary_count": 1524,
+    "median_salary_rub": "145512.240",
+    "hw3_median_rub": 150000.0,
+    "hw3_salary_count": 1241
+  },
+  {
+    "rank": 3,
+    "stack_size": 1,
+    "stack": [
+      "git"
+    ],
+    "vacancy_count": 1809,
+    "salary_count": 1150,
+    "median_salary_rub": "140000.000",
+    "hw3_median_rub": 140000.0,
+    "hw3_salary_count": 942
+  },
+  {
+    "rank": 4,
+    "stack_size": 1,
+    "stack": [
+      "laravel"
+    ],
+    "vacancy_count": 1441,
+    "salary_count": 886,
+    "median_salary_rub": "140000.000",
+    "hw3_median_rub": 140000.0,
+    "hw3_salary_count": 713
+  },
+  {
+    "rank": 5,
+    "stack_size": 1,
+    "stack": [
+      "javascript"
+    ],
+    "vacancy_count": 1200,
+    "salary_count": 836,
+    "median_salary_rub": "120000.000",
+    "hw3_median_rub": 120000.0,
+    "hw3_salary_count": 655
+  },
+  {
+    "rank": 6,
+    "stack_size": 1,
+    "stack": [
+      "postgresql"
+    ],
+    "vacancy_count": 1030,
+    "salary_count": 599,
+    "median_salary_rub": "174000.000",
+    "hw3_median_rub": 175000.0,
+    "hw3_salary_count": 497
+  },
+  {
+    "rank": 7,
+    "stack_size": 1,
+    "stack": [
+      "docker"
+    ],
+    "vacancy_count": 964,
+    "salary_count": 597,
+    "median_salary_rub": "180000.000",
+    "hw3_median_rub": 180000.0,
+    "hw3_salary_count": 497
+  },
+  {
+    "rank": 8,
+    "stack_size": 1,
+    "stack": [
+      "symfony"
+    ],
+    "vacancy_count": 919,
+    "salary_count": 458,
+    "median_salary_rub": "180000.000",
+    "hw3_median_rub": 180000.0,
+    "hw3_salary_count": 359
+  },
+  {
+    "rank": 9,
+    "stack_size": 1,
+    "stack": [
+      "html"
+    ],
+    "vacancy_count": 906,
+    "salary_count": 687,
+    "median_salary_rub": "100000.000",
+    "hw3_median_rub": 105000.0,
+    "hw3_salary_count": 537
+  },
+  {
+    "rank": 10,
+    "stack_size": 1,
+    "stack": [
+      "sql"
+    ],
+    "vacancy_count": 861,
+    "salary_count": 539,
+    "median_salary_rub": "130000.000",
+    "hw3_median_rub": 135000.0,
+    "hw3_salary_count": 427
+  },
+  {
+    "rank": 1,
+    "stack_size": 2,
+    "stack": [
+      "mysql",
+      "php"
+    ],
+    "vacancy_count": 2094,
+    "salary_count": 1418,
+    "median_salary_rub": "145000.000",
+    "hw3_median_rub": 145000.0,
+    "hw3_salary_count": 1151
+  },
+  {
+    "rank": 2,
+    "stack_size": 2,
+    "stack": [
+      "git",
+      "php"
+    ],
+    "vacancy_count": 1686,
+    "salary_count": 1080,
+    "median_salary_rub": "140000.000",
+    "hw3_median_rub": 140000.0,
+    "hw3_salary_count": 882
+  },
+  {
+    "rank": 3,
+    "stack_size": 2,
+    "stack": [
+      "laravel",
+      "php"
+    ],
+    "vacancy_count": 1342,
+    "salary_count": 821,
+    "median_salary_rub": "140000.000",
+    "hw3_median_rub": 140000.0,
+    "hw3_salary_count": 657
+  },
+  {
+    "rank": 4,
+    "stack_size": 2,
+    "stack": [
+      "git",
+      "mysql"
+    ],
+    "vacancy_count": 1116,
+    "salary_count": 743,
+    "median_salary_rub": "135000.000",
+    "hw3_median_rub": 135000.0,
+    "hw3_salary_count": 586
+  },
+  {
+    "rank": 5,
+    "stack_size": 2,
+    "stack": [
+      "javascript",
+      "php"
+    ],
+    "vacancy_count": 1101,
+    "salary_count": 770,
+    "median_salary_rub": "117450.000",
+    "hw3_median_rub": 120000.0,
+    "hw3_salary_count": 599
+  },
+  {
+    "rank": 6,
+    "stack_size": 2,
+    "stack": [
+      "php",
+      "postgresql"
+    ],
+    "vacancy_count": 975,
+    "salary_count": 566,
+    "median_salary_rub": "175000.000",
+    "hw3_median_rub": 180000.0,
+    "hw3_salary_count": 471
+  },
+  {
+    "rank": 7,
+    "stack_size": 2,
+    "stack": [
+      "docker",
+      "php"
+    ],
+    "vacancy_count": 907,
+    "salary_count": 563,
+    "median_salary_rub": "180000.000",
+    "hw3_median_rub": 180000.0,
+    "hw3_salary_count": 467
+  },
+  {
+    "rank": 8,
+    "stack_size": 2,
+    "stack": [
+      "php",
+      "symfony"
+    ],
+    "vacancy_count": 872,
+    "salary_count": 432,
+    "median_salary_rub": "187500.000",
+    "hw3_median_rub": 180000.0,
+    "hw3_salary_count": 337
+  },
+  {
+    "rank": 9,
+    "stack_size": 2,
+    "stack": [
+      "html",
+      "php"
+    ],
+    "vacancy_count": 837,
+    "salary_count": 633,
+    "median_salary_rub": "100000.000",
+    "hw3_median_rub": 102500.0,
+    "hw3_salary_count": 487
+  },
+  {
+    "rank": 10,
+    "stack_size": 2,
+    "stack": [
+      "php",
+      "sql"
+    ],
+    "vacancy_count": 800,
+    "salary_count": 501,
+    "median_salary_rub": "130500.000",
+    "hw3_median_rub": 137500.0,
+    "hw3_salary_count": 392
+  },
+  {
+    "rank": 1,
+    "stack_size": 3,
+    "stack": [
+      "git",
+      "mysql",
+      "php"
+    ],
+    "vacancy_count": 1030,
+    "salary_count": 690,
+    "median_salary_rub": "135000.000",
+    "hw3_median_rub": 135000.0,
+    "hw3_salary_count": 540
+  },
+  {
+    "rank": 2,
+    "stack_size": 3,
+    "stack": [
+      "javascript",
+      "mysql",
+      "php"
+    ],
+    "vacancy_count": 717,
+    "salary_count": 536,
+    "median_salary_rub": "120000.000",
+    "hw3_median_rub": 120000.0,
+    "hw3_salary_count": 415
+  },
+  {
+    "rank": 3,
+    "stack_size": 3,
+    "stack": [
+      "laravel",
+      "mysql",
+      "php"
+    ],
+    "vacancy_count": 696,
+    "salary_count": 468,
+    "median_salary_rub": "135000.000",
+    "hw3_median_rub": 135000.0,
+    "hw3_salary_count": 368
+  },
+  {
+    "rank": 4,
+    "stack_size": 3,
+    "stack": [
+      "git",
+      "laravel",
+      "php"
+    ],
+    "vacancy_count": 641,
+    "salary_count": 413,
+    "median_salary_rub": "135000.000",
+    "hw3_median_rub": 135000.0,
+    "hw3_salary_count": 336
+  },
+  {
+    "rank": 5,
+    "stack_size": 3,
+    "stack": [
+      "html",
+      "mysql",
+      "php"
+    ],
+    "vacancy_count": 544,
+    "salary_count": 419,
+    "median_salary_rub": "104400.000",
+    "hw3_median_rub": 105000.0,
+    "hw3_salary_count": 337
+  },
+  {
+    "rank": 6,
+    "stack_size": 3,
+    "stack": [
+      "git",
+      "javascript",
+      "php"
+    ],
+    "vacancy_count": 535,
+    "salary_count": 393,
+    "median_salary_rub": "130000.000",
+    "hw3_median_rub": 125000.0,
+    "hw3_salary_count": 284
+  },
+  {
+    "rank": 7,
+    "stack_size": 3,
+    "stack": [
+      "html",
+      "javascript",
+      "php"
+    ],
+    "vacancy_count": 526,
+    "salary_count": 397,
+    "median_salary_rub": "100000.000",
+    "hw3_median_rub": 100000.0,
+    "hw3_salary_count": 308
+  },
+  {
+    "rank": 8,
+    "stack_size": 3,
+    "stack": [
+      "css",
+      "html",
+      "php"
+    ],
+    "vacancy_count": 493,
+    "salary_count": 370,
+    "median_salary_rub": "90000.000",
+    "hw3_median_rub": 100000.0,
+    "hw3_salary_count": 280
+  },
+  {
+    "rank": 9,
+    "stack_size": 3,
+    "stack": [
+      "git",
+      "php",
+      "ооп"
+    ],
+    "vacancy_count": 481,
+    "salary_count": 302,
+    "median_salary_rub": "129500.000",
+    "hw3_median_rub": 127000.0,
+    "hw3_salary_count": 252
+  },
+  {
+    "rank": 10,
+    "stack_size": 3,
+    "stack": [
+      "docker",
+      "mysql",
+      "php"
+    ],
+    "vacancy_count": 463,
+    "salary_count": 319,
+    "median_salary_rub": "175000.000",
+    "hw3_median_rub": 180000.0,
+    "hw3_salary_count": 257
+  }
+]

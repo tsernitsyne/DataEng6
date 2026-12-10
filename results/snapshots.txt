@@ -1,0 +1,4 @@
+version  snapshot_id          parent               operation  threshold  Moscow time
+hw3      1847840783114194773  -                    append     30         2026-12-10 18:29:48
+-        4505907582312131077  1847840783114194773  delete     10         2026-12-10 18:29:51
+current  3010857856786720493  4505907582312131077  append     10         2026-12-10 18:29:51
